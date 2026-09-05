@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://et43e4suq35o"]
+
+[ext_resource type="Script" uid="uid://cpkejjagbm6uh" path="res://Script/Player.gd" id="1_6l3be"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_g4v7s"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_3eeal"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1554221119]
+script = ExtResource("1_6l3be")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1318307589]
+mesh = SubResource("CapsuleMesh_g4v7s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=612360273]
+shape = SubResource("CapsuleShape3D_g4v7s")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1004685644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, -0.3)
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1727735971]
+replication_config = SubResource("SceneReplicationConfig_3eeal")

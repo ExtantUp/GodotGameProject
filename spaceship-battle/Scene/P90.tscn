@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dvwu3ogtfoff7"]
+
+[ext_resource type="PackedScene" uid="uid://c1uuqg11yrksv" path="res://Model/P90.glb" id="1_is5ct"]
+
+[node name="Node3D" type="Node3D" unique_id=883356631]
+
+[node name="P90" parent="." unique_id=1821674893 instance=ExtResource("1_is5ct")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9552746, -1, 0.014149189)

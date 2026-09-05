@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://cujmhjatckhtk"]
+
+[ext_resource type="Script" uid="uid://c3d4k48ibawly" path="res://Script/Lobby.gd" id="1_x20br"]
+
+[node name="Lobby" type="Control" unique_id=1625775688]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x20br")
+
+[node name="HostButton" type="Button" parent="." unique_id=1476679412]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "创建房间"
+
+[node name="JoinButton" type="Button" parent="." unique_id=1472126220]
+layout_mode = 0
+offset_top = 50.0
+offset_right = 72.0
+offset_bottom = 81.0
+text = "加入游戏"
+
+[node name="PlayerList" type="ItemList" parent="." unique_id=64481682]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 91.0
+offset_right = 395.0
+offset_bottom = 395.0
+
+[node name="StartButton" type="Button" parent="." unique_id=610690793]
+layout_mode = 0
+offset_left = 100.0
+offset_right = 172.0
+offset_bottom = 31.0
+text = "开始游戏（仅主机端）"
