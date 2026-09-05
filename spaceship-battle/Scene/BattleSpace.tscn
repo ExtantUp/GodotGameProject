@@ -13,5 +13,5 @@ size = Vector3(200, 1, 200)
 transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 0, 0, 15)
 
 [node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=487957408]
-_spawnable_scenes = PackedStringArray("res://Scene/Player.tscn")
+_spawnable_scenes = PackedStringArray("uid://et43e4suq35o")
 spawn_path = NodePath("..")
