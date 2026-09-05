@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cgsssomc3knhi"]
+
+[ext_resource type="PackedScene" uid="uid://degkhlmjgaoax" path="res://Model/Ship.glb" id="1_ht3t4"]
+
+[node name="Ship" type="Node3D" unique_id=966322341]
+
+[node name="AuxScene" parent="." unique_id=781130316 instance=ExtResource("1_ht3t4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018856406, 0, -0.026824713)
