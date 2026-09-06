@@ -1,6 +1,17 @@
 [gd_scene format=3 uid="uid://bo3tfp8q58v7f"]
 
 [ext_resource type="Script" uid="uid://be07g28kf2022" path="res://Script/BattleSpace.gd" id="1_rn8e8"]
+[ext_resource type="Texture2D" uid="uid://casgfeyvljq75" path="res://Asset/Sky/qwantani_moonrise_puresky_4k.exr" id="2_os5nm"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_57qmd"]
+panorama = ExtResource("2_os5nm")
+
+[sub_resource type="Sky" id="Sky_yf5fn"]
+sky_material = SubResource("PanoramaSkyMaterial_57qmd")
+
+[sub_resource type="Environment" id="Environment_g4v7s"]
+background_mode = 2
+sky = SubResource("Sky_yf5fn")
 
 [node name="BattleSpace" type="Node3D" unique_id=1594245990]
 script = ExtResource("1_rn8e8")
@@ -15,3 +26,6 @@ transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.70710
 [node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=487957408]
 _spawnable_scenes = PackedStringArray("uid://et43e4suq35o")
 spawn_path = NodePath("..")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=513680582]
+environment = SubResource("Environment_g4v7s")
